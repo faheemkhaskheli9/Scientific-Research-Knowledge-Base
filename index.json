@@ -1,0 +1,142 @@
+[
+  {
+    "id": "research-questions-and-hypotheses",
+    "title": "Research questions and hypotheses",
+    "path": "methods/research-questions-and-hypotheses.md",
+    "domain": "methods",
+    "tags": [
+      "research",
+      "hypothesis",
+      "falsifiability",
+      "outcome"
+    ],
+    "status": "draft",
+    "sources": [
+      "https://itl.nist.gov/div898/handbook/pri/section1/pri11.htm",
+      "https://www.nationalacademies.org/read/25303/chapter/4"
+    ]
+  },
+  {
+    "id": "experimental-design-and-randomization",
+    "title": "Experimental design and randomization",
+    "path": "methods/experimental-design-and-randomization.md",
+    "domain": "methods",
+    "tags": [
+      "randomization",
+      "blocking",
+      "control",
+      "factorial"
+    ],
+    "status": "draft",
+    "sources": [
+      "https://itl.nist.gov/div898/handbook/pri/section1/pri11.htm"
+    ]
+  },
+  {
+    "id": "effect-sizes-and-uncertainty",
+    "title": "Effect sizes and uncertainty",
+    "path": "statistics/effect-sizes-and-uncertainty.md",
+    "domain": "statistics",
+    "tags": [
+      "effect",
+      "size",
+      "confidence",
+      "interval",
+      "statistical",
+      "significance"
+    ],
+    "status": "draft",
+    "sources": [
+      "https://openstax.org/books/introductory-statistics-2e/pages/1-introduction",
+      "https://www.nationalacademies.org/read/25303/chapter/4"
+    ]
+  },
+  {
+    "id": "systematic-evidence-synthesis",
+    "title": "Systematic evidence synthesis",
+    "path": "literature/systematic-evidence-synthesis.md",
+    "domain": "literature",
+    "tags": [
+      "systematic",
+      "review",
+      "prisma",
+      "inclusion",
+      "evidence"
+    ],
+    "status": "draft",
+    "sources": [
+      "https://www.prisma-statement.org/prisma-2020"
+    ]
+  },
+  {
+    "id": "computational-reproducibility",
+    "title": "Computational reproducibility",
+    "path": "reproducibility/computational-reproducibility.md",
+    "domain": "reproducibility",
+    "tags": [
+      "reproducibility",
+      "replication",
+      "seeds",
+      "environment"
+    ],
+    "status": "draft",
+    "sources": [
+      "https://www.nationalacademies.org/read/25303/chapter/4",
+      "https://www.nationalacademies.org/read/25303/chapter/8"
+    ]
+  },
+  {
+    "id": "data-provenance-and-measurement-quality",
+    "title": "Data provenance and measurement quality",
+    "path": "data/data-provenance-and-measurement-quality.md",
+    "domain": "data",
+    "tags": [
+      "provenance",
+      "data",
+      "dictionary",
+      "missingness",
+      "measurement"
+    ],
+    "status": "draft",
+    "sources": [
+      "https://www.nationalacademies.org/read/25303/chapter/4"
+    ]
+  },
+  {
+    "id": "research-integrity-and-adversarial-review",
+    "title": "Research integrity and adversarial review",
+    "path": "ethics/research-integrity-and-adversarial-review.md",
+    "domain": "ethics",
+    "tags": [
+      "ethics",
+      "bias",
+      "conflicts",
+      "negative",
+      "results"
+    ],
+    "status": "draft",
+    "sources": [
+      "https://www.nationalacademies.org/read/25303/chapter/4",
+      "https://www.nationalacademies.org/read/25303/chapter/8"
+    ]
+  },
+  {
+    "id": "autonomous-research-workflow",
+    "title": "Autonomous research workflow",
+    "path": "automation/autonomous-research-workflow.md",
+    "domain": "automation",
+    "tags": [
+      "agent",
+      "scientific",
+      "discovery",
+      "hypothesis",
+      "experiment",
+      "evaluation"
+    ],
+    "status": "draft",
+    "sources": [
+      "https://www.nationalacademies.org/read/25303/chapter/4",
+      "https://itl.nist.gov/div898/handbook/pri/section1/pri11.htm"
+    ]
+  }
+]
