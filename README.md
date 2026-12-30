@@ -39,3 +39,9 @@ Browse the [public knowledge base directory](https://github.com/faheemkhaskheli9
 - Run standalone examples from [simulations](simulations/README.md).
 - Validate: `python -m unittest discover -v`.
 - Cross-domain catalog: [https://github.com/faheemkhaskheli9/KnowledgeBase](https://github.com/faheemkhaskheli9/KnowledgeBase).
+
+## Next-phase topics
+
+- [Preregistration and analysis plans](methods/preregistration-and-analysis-plans.md) — preregistration, protocol, confirmatory, exploratory, analysis
+- [Observational studies and confounding](methods/observational-studies-and-confounding.md) — observational, study, cohort, confounding, causal, inference, strobe
+- [Power and sample size planning](statistics/power-and-sample-size-planning.md) — power, sample, size, type, ii, error, sensitivity, simulation

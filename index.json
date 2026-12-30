@@ -138,5 +138,61 @@
       "https://www.nationalacademies.org/read/25303/chapter/4",
       "https://itl.nist.gov/div898/handbook/pri/section1/pri11.htm"
     ]
+  },
+  {
+    "id": "preregistration-and-analysis-plans",
+    "title": "Preregistration and analysis plans",
+    "path": "methods/preregistration-and-analysis-plans.md",
+    "domain": "methods",
+    "tags": [
+      "preregistration",
+      "protocol",
+      "confirmatory",
+      "exploratory",
+      "analysis"
+    ],
+    "status": "draft",
+    "sources": [
+      "https://www.cos.io/initiatives/prereg"
+    ]
+  },
+  {
+    "id": "observational-studies-and-confounding",
+    "title": "Observational studies and confounding",
+    "path": "methods/observational-studies-and-confounding.md",
+    "domain": "methods",
+    "tags": [
+      "observational",
+      "study",
+      "cohort",
+      "confounding",
+      "causal",
+      "inference",
+      "strobe"
+    ],
+    "status": "draft",
+    "sources": [
+      "https://equator-network.org/reporting-guidelines/strobe/index.html"
+    ]
+  },
+  {
+    "id": "power-and-sample-size-planning",
+    "title": "Power and sample size planning",
+    "path": "statistics/power-and-sample-size-planning.md",
+    "domain": "statistics",
+    "tags": [
+      "power",
+      "sample",
+      "size",
+      "type",
+      "ii",
+      "error",
+      "sensitivity",
+      "simulation"
+    ],
+    "status": "draft",
+    "sources": [
+      "https://itl.nist.gov/div898/handbook/pri/section1/pri11.htm"
+    ]
   }
 ]

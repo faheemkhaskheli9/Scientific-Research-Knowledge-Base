@@ -8,3 +8,9 @@
 - [Data provenance and measurement quality](data/data-provenance-and-measurement-quality.md) — provenance, data, dictionary, missingness, measurement
 - [Research integrity and adversarial review](ethics/research-integrity-and-adversarial-review.md) — ethics, bias, conflicts, negative, results
 - [Autonomous research workflow](automation/autonomous-research-workflow.md) — agent, scientific, discovery, hypothesis, experiment, evaluation
+
+## Next-phase topics
+
+- [Preregistration and analysis plans](methods/preregistration-and-analysis-plans.md) — preregistration, protocol, confirmatory, exploratory, analysis
+- [Observational studies and confounding](methods/observational-studies-and-confounding.md) — observational, study, cohort, confounding, causal, inference, strobe
+- [Power and sample size planning](statistics/power-and-sample-size-planning.md) — power, sample, size, type, ii, error, sensitivity, simulation

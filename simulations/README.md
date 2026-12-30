@@ -7,3 +7,5 @@ Every script uses only Python 3.10+ standard library and synthetic or analytical
 - [bootstrap_mean.py](bootstrap_mean.py): `python simulations/bootstrap_mean.py`
 
 Related project: [https://github.com/faheemkhaskheli9/Simulations](https://github.com/faheemkhaskheli9/Simulations).
+
+- [power_ztest.py](power_ztest.py): `python simulations/power_ztest.py` (CSV output; synthetic or analytical teaching demonstration).
